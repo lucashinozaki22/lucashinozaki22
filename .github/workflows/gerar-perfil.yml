@@ -1,0 +1,106 @@
+name: Gerar perfil
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/gerar-perfil.yml", "gerar.py"]
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar imagens do perfil
+        run: |
+          if [ ! -f gerar.py ]; then
+            tr -d ' ' <<'B64' | base64 -d | gunzip > gerar.py
+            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
+          B64
+          fi
+          python3 gerar.py
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Salvar
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A assets profile-3d-contrib gerar.py
+          git commit -m "atualiza imagens do perfil" || echo "sem mudancas"
+          git push
