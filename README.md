@@ -29,7 +29,7 @@
 <img src="assets/sec-03.svg" width="100%" alt="stack"/>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,postgres,git,github,vscode,linux&theme=dark" alt="Tecnologias"/>
+<img src="https://skillicons.dev/icons?i=py,git,github,vscode&theme=dark" alt="Tecnologias"/>
 </div>
 <br/>
 <img src="assets/stack.svg" width="100%" alt="Stack"/>
