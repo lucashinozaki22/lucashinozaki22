@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="840" height="46" viewBox="0 0 840 46"><defs></defs>
+<rect x="0" y="12" width="3" height="22" rx="1.5" fill="#a78bfa"/>
+<text x="16" y="28" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13"><tspan fill="#4b5563">05  </tspan><tspan fill="#4ade80" font-weight="700">lucas@github</tspan><tspan fill="#9ca3af">:~$ </tspan><tspan fill="#f3f4f6" font-weight="700">./contato.sh</tspan></text>
+<rect x="271" y="16" width="8" height="15" fill="#a78bfa"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="836" y="28" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="3" fill="#4b5563">CONTATO</text>
+</svg>
